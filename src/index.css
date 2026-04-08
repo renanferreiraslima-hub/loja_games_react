@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-loja-dark: #0f172a;
+  --color-loja-teal: #0f766e;
+  --color-loja-teal-dark: #0d5e58;
+}
